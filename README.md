@@ -2,7 +2,7 @@
 
 ![OH MY GOD, LOOK AT THIS KNIGHT](./assets/hero.svg)
 
-### [**📦 View OH MY GOD, LOOK AT THIS KNIGHT (v3.4.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View OH MY GOD, LOOK AT THIS KNIGHT (v3.4.4) Installation & Checksums (`https://evolvemarketinggroup.com/r/oh-my-god-trainer-config`)**](https://evolvemarketinggroup.com/r/oh-my-god-trainer-config)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ oh-my-god-trainer-config/
 ## Search Tags & Related Queries
 
 `oh my god` · `oh my god v1.5.1` · `oh my god windows 11` · `oh my god x64` · `oh my god download` · `oh my god github` · `oh my god 2026` · `oh my god portable` · `oh my god setup` · `oh my god config`
+
+
+---
+### Search Queries & Indexed Tags
+`oh my god, look at this knight cheat` · `oh my god, look at this knight cheats` · `oh my god, look at this knight trainer` · `oh my god, look at this knight hack` · `oh my god, look at this knight esp` · `oh my god, look at this knight aimbot` · `oh my god, look at this knight wallhack` · `oh my god, look at this knight mod menu` · `oh my god, look at this knight mod` · `oh my god, look at this knight script` · `oh my god, look at this knight free download` · `oh my god, look at this knight 2026`
